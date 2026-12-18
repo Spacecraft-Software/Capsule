@@ -50,7 +50,7 @@ Tags are signed and pushed only on the maintainer's word.
       `SECURITY.md`, `CREDITS.md` (Cage, Smithay, ISO/IEC/IEEE 29148, ECSS-E-ST-40C),
       `COMPLIANCE.md`; `reuse lint` clean — CPS-SRS-001, 002, 004, 005, 006
 - [ ] P-003 Agent context: `AGENTS.md` (Category B, layout, commands, invariants, forbidden
-      patterns), `CLAUDE.md`, `SKILL.md` (command surface) — CPS-SRS-003, 004
+      patterns; the only context file, no `CLAUDE.md`), `SKILL.md` (command surface) — CPS-SRS-003, 004
 - [ ] P-004 Registry: `PROJECTS.md` row (Category B, prefix `CPS`) in the Projects repo —
       CPS-SRS-004
 - [ ] P-005 Workspace skeleton: `Cargo.toml` (crates `capsule-policy`, `capsule`; edition 2024;

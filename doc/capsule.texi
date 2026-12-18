@@ -250,8 +250,9 @@ Rationale: the project posture is stated where a reader looks first.
 Source: Standard §5.2. Method: inspection. Priority: mandatory. Status: draft.
 
 @item CPS-SRS-003 @emph{Agent context files}
-The repository shall carry @file{AGENTS.md}, @file{CLAUDE.md}, and
-@file{SKILL.md} at its root.
+The repository shall carry @file{AGENTS.md} and @file{SKILL.md} at its
+root, and no @file{CLAUDE.md} or other harness-specific context file
+(Standard §5.7).
 
 Rationale: agents load project invariants and the command surface from these
 files. Source: Standard §5.7; CLI Standard rule 4. Method: inspection.
